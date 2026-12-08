@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Server Resource Monitoring & Automated Service Management System",
+  "description": "Operating Systems project for real-time host resource monitoring, threshold-based alerting, simulated hospital server telemetry, automated service recovery, and SQLite activity logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

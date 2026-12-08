@@ -1,0 +1,8 @@
+server_id,server_name,server_type,timestamp,cpu_usage,memory_usage,disk_usage,network_upload,network_download,service_status
+SRV-HIS-01,Central EHR Primary,Hospital Information System (HIS) Server,2026-12-02T09:00:00Z,38.4,54.2,46.5,112.5,348.2,Active
+SRV-HIS-01,Central EHR Primary,Hospital Information System (HIS) Server,2026-12-02T09:05:00Z,44.1,57.8,46.6,125.0,390.4,Active
+SRV-LAB-01,Pathology LIS Node,Laboratory Server,2026-12-02T09:00:00Z,52.0,63.5,58.2,84.0,192.3,Active
+SRV-LAB-01,Pathology LIS Node,Laboratory Server,2026-12-02T09:05:00Z,74.8,78.4,58.3,142.6,310.5,Degraded
+SRV-PHARM-01,Dispensing Node,Pharmacy Server,2026-12-02T09:00:00Z,31.2,48.0,41.5,45.2,96.4,Active
+SRV-BILL-01,Claims Ledger Node,Billing Server,2026-12-02T09:00:00Z,26.8,44.1,39.0,38.4,88.2,Active
+SRV-IMG-01,PACS DICOM Archive,Medical Imaging Server,2026-12-02T09:00:00Z,61.5,71.2,82.4,410.0,1280.5,Active
